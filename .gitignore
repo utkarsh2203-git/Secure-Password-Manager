@@ -1,0 +1,6 @@
+database/
+backups/
+keys/
+__pycache__/
+venv/
+*.pyc
